@@ -89,7 +89,7 @@
 	<BN_JokeBats_Name>【玩笑】蝙蝠病原體</BN_JokeBats_Name>
 	<BN_JokeBats_Text>！！！突發新聞！！！
 
-一個以蝙蝠為主食的小據點發現了一種新的致命病原體。總部位於{FACTION_name}領地的一家知名製藥公司接手了疫苗研發。初步檢驗後發現，一發顆粒迫擊砲彈就是最佳的接種方式。疾病被成功擊敗了。那個據點也是。</BN_JokeBats_Text>
+一個以蝙蝠為主食的小據點發現了一種新的致命病原體。總部位於{FACTION_name}領地的一家知名製藥公司接手了疫苗研發。初步檢驗後發現，一劑反粒子迫擊砲彈頭就是最佳的接種方式。疾病被成功擊敗了。那個據點也是。</BN_JokeBats_Text>
 
 	<BN_JokeOrbital_Name>【玩笑】邊緣世界題材的熱門遊戲</BN_JokeOrbital_Name>
 	<BN_JokeOrbital_Text>！！！突發新聞！！！
@@ -181,7 +181,7 @@
 	<BN_Active_CommsDown_Desc>空中訊號受到干擾：無法聯絡任何派系。</BN_Active_CommsDown_Desc>
 
 	<BN_AnomalyBreach_Name>收容失效</BN_AnomalyBreach_Name>
-	<BN_AnomalyBreach_Text>一座研究設施發生收容失效。儘管已迅速調派顆粒砲彈轟擊現場加以壓制，各地據點仍陸續回報遭到異常實體攻擊。</BN_AnomalyBreach_Text>
+	<BN_AnomalyBreach_Text>一座研究設施發生收容失效。儘管已迅速以反粒子彈頭轟擊現場加以壓制，各地據點仍陸續回報遭到異常實體攻擊。</BN_AnomalyBreach_Text>
 
 	<BN_AlliedGifts_Name>盟友的外交任務</BN_AlliedGifts_Name>
 	<BN_AlliedGifts_Text>{FACTION_name}的領袖決定執行一項外交任務，改善與鄰近勢力的關係。盟友們都收到了以運輸艙送來的幾份禮物。</BN_AlliedGifts_Text>
