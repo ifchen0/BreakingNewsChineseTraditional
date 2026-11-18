@@ -290,7 +290,7 @@
 	<BN_TravelerSettlements_Text>受惠于贸易与外交，许多小型旅人营地发展成了正式的定居点。世界上出现了以下定居点：{0}。</BN_TravelerSettlements_Text>
 
 	<BN_VampireRefugees_Name>假面舞会落幕</BN_VampireRefugees_Name>
-	<BN_VampireRefugees_Intro>吸血鬼的伪装被揭穿了。赫血种猎人击溃了一个庞大的吸血鬼社群。不过仍有许多吸血鬼逃了出来，正在寻找新的栖身之所。</BN_VampireRefugees_Intro>
+	<BN_VampireRefugees_Intro>“假面”已被揭穿。赫血种猎人击溃了一大群吸血的家伙。不过仍有不少逃了出来，正在寻找新的栖身之所。</BN_VampireRefugees_Intro>
 	<BN_VampireRefugees_Incoming>赫血种社群的残党正朝你的定居点前进。再过一两天，他们就会抵达并请求庇护。</BN_VampireRefugees_Incoming>
 	<BN_VampireRefugees_Title>赫血种请求庇护</BN_VampireRefugees_Title>
 	<BN_VampireRefugees_Text>两名赫血种和几名仆从来到了你的定居点。他们筋疲力尽，请求暂时的庇护。如果你拒绝，他们可能会试图以武力夺取定居点。</BN_VampireRefugees_Text>
@@ -301,7 +301,7 @@
 	<BN_VampireRefugees_Attacked>遭到拒绝的赫血种决定以武力夺取你的定居点。准备战斗！</BN_VampireRefugees_Attacked>
 	<BN_VampireRefugees_Left>赫血种接受了你的拒绝，默默离开，消失在荒野中。</BN_VampireRefugees_Left>
 	<BN_Active_VampireRefugeesPending>赫血种接近中</BN_Active_VampireRefugeesPending>
-	<BN_Active_VampireRefugeesPending_Desc>流离失所的吸血鬼正在寻找新家，很快就会抵达。</BN_Active_VampireRefugeesPending_Desc>
+	<BN_Active_VampireRefugeesPending_Desc>这群流离失所的吸血家伙正在寻找新家，很快就会抵达。</BN_Active_VampireRefugeesPending_Desc>
 
 	<BN_HemophageHunters_Title>赫血种猎人</BN_HemophageHunters_Title>
 	<BN_HemophageHunters_Text>得知你收留了赫血种的猎人们来到了你的定居点。他们配备枪械，装备精良。准备战斗！</BN_HemophageHunters_Text>

@@ -290,7 +290,7 @@
 	<BN_TravelerSettlements_Text>受惠於貿易與外交，許多小型旅人營地發展成了正式的據點。世界上出現了以下據點：{0}。</BN_TravelerSettlements_Text>
 
 	<BN_VampireRefugees_Name>假面舞會落幕</BN_VampireRefugees_Name>
-	<BN_VampireRefugees_Intro>吸血鬼的偽裝被揭穿了。噬血者獵人擊潰了一個龐大的吸血鬼社群。不過仍有許多吸血鬼逃了出來，正在尋找新的棲身之所。</BN_VampireRefugees_Intro>
+	<BN_VampireRefugees_Intro>「假面」已被揭穿。噬血者獵人擊潰了一大群吸血的傢伙。不過仍有不少逃了出來，正在尋找新的棲身之所。</BN_VampireRefugees_Intro>
 	<BN_VampireRefugees_Incoming>噬血者社群的殘黨正朝你的據點前進。再過一兩天，他們就會抵達並請求庇護。</BN_VampireRefugees_Incoming>
 	<BN_VampireRefugees_Title>噬血者請求庇護</BN_VampireRefugees_Title>
 	<BN_VampireRefugees_Text>兩名噬血者和幾名僕從來到了你的據點。他們筋疲力盡，請求暫時的庇護。如果你拒絕，他們可能會試圖以武力奪取據點。</BN_VampireRefugees_Text>
@@ -301,7 +301,7 @@
 	<BN_VampireRefugees_Attacked>遭到拒絕的噬血者決定以武力奪取你的據點。準備戰鬥！</BN_VampireRefugees_Attacked>
 	<BN_VampireRefugees_Left>噬血者接受了你的拒絕，默默離開，消失在荒野中。</BN_VampireRefugees_Left>
 	<BN_Active_VampireRefugeesPending>噬血者接近中</BN_Active_VampireRefugeesPending>
-	<BN_Active_VampireRefugeesPending_Desc>流離失所的吸血鬼正在尋找新家，很快就會抵達。</BN_Active_VampireRefugeesPending_Desc>
+	<BN_Active_VampireRefugeesPending_Desc>這群流離失所的吸血傢伙正在尋找新家，很快就會抵達。</BN_Active_VampireRefugeesPending_Desc>
 
 	<BN_HemophageHunters_Title>噬血者獵人</BN_HemophageHunters_Title>
 	<BN_HemophageHunters_Text>得知你收留了噬血者的獵人們來到了你的據點。他們配備槍械，裝備精良。準備戰鬥！</BN_HemophageHunters_Text>
